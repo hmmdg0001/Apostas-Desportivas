@@ -1,0 +1,15 @@
+# Executáveis compilados
+*.exe
+
+# Diretório de saída das compilações
+output/
+
+# Configurações do editor (VS Code)
+.vscode/
+
+# Ficheiros temporários do sistema
+*.o
+*.obj
+*.out
+*.ilk
+*.pdb
